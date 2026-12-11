@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Вика Дысина">
+    <meta name="description" content="Запись на психологическую консультацию к Каролине Мулице">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись на консультацию — Каролина Мулица</title>
+    
+    <link rel="icon" type="image/x-icon" href="../assets/images/x-icon">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Pinyon+Script&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    
+
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body id="top">
+
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">Каролина Мулица</a>
+            <div class="nav-links">
+                <a href="../index.html">← На главную</a>
+                <a href="contacts.html">Справочная информация</a>
+            </div>
+            <a href="../index.html" class="btn-secondary">Вернуться назад</a>
+        </div>
+    </nav>
+
+
+    <header class="page-header">
+        <div class="container">
+            <span class="badge">Онлайн-запись</span>
+            <h1>Запись на консультацию</h1>
+            <p class="hero-subtitle">Заполните короткую анкету ниже. Я свяжусь с вами в течение дня, чтобы подобрать удобное время для встречи</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="booking-section">
+            <div class="booking-card">
+                <form action="#" method="post" class="booking-form">
+                    <div class="form-group">
+                        <label for="client-name">Ваше имя *</label>
+                        <input type="text" id="client-name" name="name" placeholder="Например, Анна" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="client-contact">Как с вами связаться (Telegram или телефон) *</label>
+                        <input type="text" id="client-contact" name="contact" placeholder="@username или +375 (29) 000-00-00" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="session-format">Предпочтительный формат встречи</label>
+                        <select id="session-format" name="format">
+                            <option value="online">Онлайн-консультация (55 минут)</option>
+                            <option value="offline">Очно в г. Минске (55 минут)</option>
+                            <option value="intro">Первичное знакомство и диагностика (30 минут)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="client-message">Ваш запрос или удобное время (необязательно)</label>
+                        <textarea id="client-message" name="message" rows="4" placeholder="Кратко опишите, с чем вы хотели бы поработать, или укажите удобные дни недели..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary full-width">Отправить заявку</button>
+                    <p class="form-note">Нажимая кнопку, вы соглашаетесь с правилами конфиденциальности. Вся информация остаётся строго между нами.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <h4 class="footer-title">Каролина Мулица</h4>
+                <p class="footer-subtitle">Бережная психология и самопомощь</p>
+            </div>
+            <p class="copyright">&copy; 2026 Каролина Мулица. Все права защищены.</p>
+            <a href="../index.html" class="back-to-top">На главную ↑</a>
+        </div>
+    </footer>
+
+</body>
+</html>
